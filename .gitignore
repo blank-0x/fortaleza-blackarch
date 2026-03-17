@@ -1,0 +1,7 @@
+﻿*.log
+*.img
+*.lime
+checksums.sha256
+/var/log/
+*.key
+*.pem
